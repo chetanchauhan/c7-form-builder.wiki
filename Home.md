@@ -6,6 +6,25 @@ Welcome to the c7-form-builder wiki!
   * [Installation](https://github.com/chetanchauhan/c7-form-builder/wiki/Getting-Started#installation)
   * [Creating a Form](https://github.com/chetanchauhan/c7-form-builder/wiki/Getting-Started#creating-a-form)
   * [Basic Usage Example](https://github.com/chetanchauhan/c7-form-builder/wiki/Getting-Started#basic-usage-example)
+* Forms
+  * Admin Form
+  * Post Form
+  * Taxonomy Form
+  * Theme Form
+  * User Form
+* Fields
+  * Color Field
+  * Editor Field
+  * Email Field
+  * Group Field
+  * Hidden Field
+  * Number Field
+  * Password Field
+  * Select Field
+  * Submit Field
+  * Text Field
+  * Textarea Field
+  * URL Field
 * [Tutorials](https://github.com/chetanchauhan/c7-form-builder/wiki/Tutorials#tutorials)
   * [Displaying Forms](https://github.com/chetanchauhan/c7-form-builder/wiki/Tutorials#displaying-forms)
   * [Retrieving Form Field Values](https://github.com/chetanchauhan/c7-form-builder/wiki/Tutorials#retrieving-form-field-values)
