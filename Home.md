@@ -5,6 +5,7 @@ Welcome to the c7-form-builder wiki!
   * [What is C7 Form Builder?](https://github.com/chetanchauhan/c7-form-builder/wiki/Getting-Started#what-is-c7-form-builder)
   * [Installation](https://github.com/chetanchauhan/c7-form-builder/wiki/Getting-Started#installation)
   * [Creating a Form](https://github.com/chetanchauhan/c7-form-builder/wiki/Getting-Started#creating-a-form)
+  * [Basic Usage Example](https://github.com/chetanchauhan/c7-form-builder/wiki/Getting-Started#basic-usage-example)
 * [Tutorials](https://github.com/chetanchauhan/c7-form-builder/wiki/Tutorials#tutorials)
   * [Displaying Forms](https://github.com/chetanchauhan/c7-form-builder/wiki/Tutorials#displaying-forms)
   * [Retrieving Form Field Values](https://github.com/chetanchauhan/c7-form-builder/wiki/Tutorials#retrieving-form-field-values)
