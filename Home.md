@@ -6,7 +6,7 @@ Welcome to the c7-form-builder wiki!
   * [Installation](https://github.com/chetanchauhan/c7-form-builder/wiki/Getting-Started#installation)
   * [Creating a Form](https://github.com/chetanchauhan/c7-form-builder/wiki/Getting-Started#creating-a-form)
   * [Basic Usage Example](https://github.com/chetanchauhan/c7-form-builder/wiki/Getting-Started#basic-usage-example)
-* Forms
+* [Forms](https://github.com/chetanchauhan/c7-form-builder/wiki/Forms)
   * Admin Form
   * Post Form
   * Taxonomy Form
