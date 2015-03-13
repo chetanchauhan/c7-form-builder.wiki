@@ -32,5 +32,6 @@ Welcome to the c7-form-builder wiki!
 * Developers
   * Action Reference
   * Filter Reference
-##Still Have Doubt?
+
+## Still Have Doubt?
 If you still have any doubt or having any sort of trouble building forms with C7 Form Builder, feel free to [ask](https://github.com/chetanchauhan/c7-form-builder/issues/new).
