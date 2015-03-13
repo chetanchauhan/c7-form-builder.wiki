@@ -1,4 +1,3 @@
-## Forms
 C7 Form Builder has plenty of inbuilt form types which makes it easy to build forms for various WordPress areas. Below is the entire list of currently available form types along with their brief description:
 
 Form Type | Description
