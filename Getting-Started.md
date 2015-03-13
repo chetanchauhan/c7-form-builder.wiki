@@ -56,5 +56,5 @@ Also, there are many more arguments you can pass to the `register_form()` method
 
 **Note**: You may also see the [`CFB_Core`](https://github.com/chetanchauhan/c7-form-builder/blob/master/includes/abstracts/class-cfb-core.php) class that is the base for all forms, fields, storage and view types providing the args handling functionality for better understanding of how args are assigned.
 
-##Basic Example Usage
+##Basic Usage Example
 Coming soon...
