@@ -29,6 +29,8 @@ Welcome to the c7-form-builder wiki!
   * [Displaying Forms](https://github.com/chetanchauhan/c7-form-builder/wiki/Tutorials#displaying-forms)
   * [Retrieving Form Field Values](https://github.com/chetanchauhan/c7-form-builder/wiki/Tutorials#retrieving-form-field-values)
   * [Including C7 Form Builder in your plugin or theme](https://github.com/chetanchauhan/c7-form-builder/wiki/Tutorials#including-c7-form-builder-in-your-plugin-or-theme)
-  
+* Developers
+  * Action Reference
+  * Filter Reference
 ##Still Have Doubt?
 If you still have any doubt or having any sort of trouble building forms with C7 Form Builder, feel free to [ask](https://github.com/chetanchauhan/c7-form-builder/issues/new).
