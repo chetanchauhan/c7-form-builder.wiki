@@ -1,8 +1,7 @@
-## Getting Started
-### What is C7 Form Builder?
+## What is C7 Form Builder?
 C7 Form Builder provides an easy to use and powerful API allowing you to build even complex forms with ease. Using this plugin, you can create custom meta boxes, custom user profile fields, custom taxonomy fields,  setting pages or even contact forms. With C7 Form Builder, you are not limited to either frontend forms or admin forms as with other WordPress form builder plugins. 
 
-#### Features
+### Features
 * Redirect to a custom WordPress page or a URL after successful submission.
 * Break large forms into tabs.
 * Inbuilt repeatable field support. Dynamically add or remove all the bundled field types excluding hidden, select and submit field types as repeatable field support is removed intentionally from them.
@@ -13,18 +12,18 @@ C7 Form Builder provides an easy to use and powerful API allowing you to build e
 * Easy to extend and customize.
 * and much more.
 
-### Installation
-#### From your WordPress dashboard
+## Installation
+### From your WordPress dashboard
 1. Visit 'Plugins > Add New'
 2. Search for 'C7 Form Builder'
 3. Activate C7 Form Builder from your Plugins page.
 
-#### From WordPress.org
+### From WordPress.org
 1. Download the C7 Form Builder plugin
 1. Upload `c7-form-builder` to the `/wp-content/plugins/` directory
 1. Activate the plugin through the \'Plugins\' menu in WordPress
 
-### Creating a Form
+## Creating a Form
 To build forms with C7 Form Builder, you will need to register them using `cfb_register` action hook which automatically gives you access to an instance of [`CFB_Main`](https://github.com/chetanchauhan/c7-form-builder/blob/master/includes/class-cfb-main.php) class containing `register_form()` method. Ideally, all the form registration should be done from within this action hook to ensure your newly registered form works without any issue and is compatible with the future version of this plugin.
 
 Here's a basic example of registering a form:
