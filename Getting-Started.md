@@ -55,3 +55,6 @@ This creates a theme form type uniquely identified as my_prefix_form_name with a
 Also, there are many more arguments you can pass to the `register_form()` method other than the ones passed in the above example. To see the full list of arguments you can pass to it, see the form type class reference. Basically, you can pass any arg matching the name of class property (except for properties prefixed with an underscore).
 
 **Note**: You may also see the [`CFB_Core`](https://github.com/chetanchauhan/c7-form-builder/blob/master/includes/abstracts/class-cfb-core.php) class that is the base for all forms, fields, storage and view types providing the args handling functionality for better understanding of how args are assigned.
+
+##Basic Example Usage
+Coming soon...
