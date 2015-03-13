@@ -1,7 +1,7 @@
 Welcome to the c7-form-builder wiki!
 
 ## Documentation
-* [Getting Started](https://github.com/chetanchauhan/c7-form-builder/wiki/Getting-Started#getting-started)
+* [Getting Started](https://github.com/chetanchauhan/c7-form-builder/wiki/Getting-Started)
   * [What is C7 Form Builder?](https://github.com/chetanchauhan/c7-form-builder/wiki/Getting-Started#what-is-c7-form-builder)
   * [Installation](https://github.com/chetanchauhan/c7-form-builder/wiki/Getting-Started#installation)
   * [Creating a Form](https://github.com/chetanchauhan/c7-form-builder/wiki/Getting-Started#creating-a-form)
@@ -25,7 +25,7 @@ Welcome to the c7-form-builder wiki!
   * Text Field
   * Textarea Field
   * URL Field
-* [Tutorials](https://github.com/chetanchauhan/c7-form-builder/wiki/Tutorials#tutorials)
+* [Tutorials](https://github.com/chetanchauhan/c7-form-builder/wiki/Tutorials)
   * [Displaying Forms](https://github.com/chetanchauhan/c7-form-builder/wiki/Tutorials#displaying-forms)
   * [Retrieving Form Field Values](https://github.com/chetanchauhan/c7-form-builder/wiki/Tutorials#retrieving-form-field-values)
   * [Including C7 Form Builder in your plugin or theme](https://github.com/chetanchauhan/c7-form-builder/wiki/Tutorials#including-c7-form-builder-in-your-plugin-or-theme)
