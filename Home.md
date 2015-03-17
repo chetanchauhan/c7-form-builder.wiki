@@ -30,6 +30,7 @@ Welcome to the c7-form-builder wiki!
   * [Retrieving Form Field Values](https://github.com/chetanchauhan/c7-form-builder/wiki/Tutorials#retrieving-form-field-values)
   * [Including C7 Form Builder in your plugin or theme](https://github.com/chetanchauhan/c7-form-builder/wiki/Tutorials#including-c7-form-builder-in-your-plugin-or-theme)
   * Customizing Repeatable Handles
+  * Creating Frontend Post Submission Form
 * Developers
   * Action Reference
   * Filter Reference
